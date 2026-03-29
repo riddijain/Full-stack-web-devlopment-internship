@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sweet Crumbs Bakery</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #fff8f5;
+        }
+
+        .hero {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 70px 10%;
+            background: #ffe5dc;
+        }
+
+        .hero-text {
+            max-width: 500px;
+        }
+
+        .hero-text h1 {
+            font-size: 44px;
+            color: #8b3a3a;
+            margin-bottom: 15px;
+        }
+
+        .hero-text p {
+            color: #5a3e3e;
+            line-height: 1.6;
+            margin-bottom: 25px;
+        }
+
+        .hero-text button {
+            padding: 12px 28px;
+            font-size: 16px;
+            border: none;
+            border-radius: 8px;
+            background-color: #d2695f;
+            color: white;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        .hero-text button:hover {
+            background-color: #b8554d;
+        }
+
+        .hero img {
+            width: 420px;
+            border-radius: 18px;
+        }
+
+        /* Responsive for Mobile */
+        @media (max-width: 768px) {
+
+            .hero {
+                flex-direction: column;
+                text-align: center;
+                padding: 50px 20px;
+            }
+
+            .hero img {
+                width: 90%;
+                margin-top: 25px;
+            }
+
+            .hero-text h1 {
+                font-size: 32px;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+<section class="hero">
+
+    <div class="hero-text">
+        <h1>Sweet Crumbs Bakery 🍰</h1>
+
+        <p>
+            Freshly baked cakes, pastries, and breads made with love.
+            Experience the sweetness of homemade delights every day.
+        </p>
+
+        <button>Order Now</button>
+    </div>
+
+    <img src="cake.jpeg"
+         alt="Bakery Image">
+
+</section>
+
+</body>
+</html>

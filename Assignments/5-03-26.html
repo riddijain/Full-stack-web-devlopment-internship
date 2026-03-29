@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Component Hunt</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial, Helvetica, sans-serif;
+background:#f5f5f5;
+}
+
+/* HEADER */
+.header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:#111;
+color:white;
+padding:15px 40px;
+}
+
+.logo{
+font-size:22px;
+font-weight:bold;
+}
+
+.nav a{
+color:white;
+text-decoration:none;
+margin:0 15px;
+}
+
+/* HERO SECTION */
+
+.hero{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:60px;
+background:#e8ecff;
+}
+
+.hero-text{
+max-width:500px;
+}
+
+.hero-text h1{
+font-size:36px;
+margin-bottom:15px;
+}
+
+.hero-text button{
+padding:12px 25px;
+border:none;
+background:#4a5cff;
+color:white;
+cursor:pointer;
+border-radius:6px;
+}
+
+.hero img{
+width:350px;
+border-radius:10px;
+}
+
+/* FEATURES */
+
+.features{
+display:flex;
+justify-content:center;
+gap:30px;
+padding:50px;
+}
+
+.feature-card{
+background:white;
+padding:25px;
+width:220px;
+box-shadow:0 3px 10px rgba(0,0,0,0.1);
+border-radius:8px;
+text-align:center;
+}
+
+/* PRODUCTS */
+
+.products{
+padding:50px;
+text-align:center;
+}
+
+.product-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:25px;
+margin-top:30px;
+}
+
+.product-card{
+background:white;
+padding:20px;
+border-radius:8px;
+box-shadow:0 3px 10px rgba(0,0,0,0.1);
+}
+
+.product-card img{
+width:100%;
+border-radius:6px;
+}
+
+/* NEWSLETTER */
+
+.newsletter{
+background:#111;
+color:white;
+text-align:center;
+padding:50px;
+}
+
+.newsletter input{
+padding:10px;
+width:250px;
+margin-top:10px;
+}
+
+.newsletter button{
+padding:10px 20px;
+background:#4a5cff;
+color:white;
+border:none;
+margin-left:10px;
+}
+
+/* FOOTER */
+
+.footer{
+background:#222;
+color:#ccc;
+display:flex;
+justify-content:space-around;
+padding:30px;
+}
+
+.footer h4{
+color:white;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- HEADER COMPONENT -->
+<header class="header">
+
+<div class="logo">MySite</div>
+
+<nav class="nav">
+<a href="#">Home</a>
+<a href="#">Features</a>
+<a href="#">Products</a>
+<a href="#">Contact</a>
+</nav>
+
+</header>
+
+<!-- HERO COMPONENT -->
+
+<section class="hero">
+
+<div class="hero-text">
+<h1>Build Modern Websites</h1>
+<p>This section represents a hero component with heading, description and button.</p>
+<button>Get Started</button>
+</div>
+
+<img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085">
+
+</section>
+
+<!-- FEATURES COMPONENT -->
+
+<section class="features">
+
+<div class="feature-card">
+<h3>Fast</h3>
+<p>Optimized performance for modern websites.</p>
+</div>
+
+<div class="feature-card">
+<h3>Responsive</h3>
+<p>Works perfectly on mobile and desktop.</p>
+</div>
+
+<div class="feature-card">
+<h3>Secure</h3>
+<p>Built with best development practices.</p>
+</div>
+
+</section>
+
+<!-- PRODUCTS COMPONENT -->
+
+<section class="products">
+
+<h2>Popular Products</h2>
+
+<div class="product-grid">
+
+<div class="product-card">
+<img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c">
+<h4>Product One</h4>
+</div>
+
+<div class="product-card">
+<img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d">
+<h4>Product Two</h4>
+</div>
+
+<div class="product-card">
+<img src="https://images.unsplash.com/photo-1518770660439-4636190af475">
+<h4>Product Three</h4>
+</div>
+
+</div>
+
+</section>
+
+<!-- NEWSLETTER COMPONENT -->
+
+<section class="newsletter">
+
+<h2>Subscribe to our Newsletter</h2>
+<input type="email" placeholder="Enter your email">
+<button>Subscribe</button>
+
+</section>
+
+<!-- FOOTER COMPONENT -->
+
+<footer class="footer">
+
+<div>
+<h4>Company</h4>
+<p>About</p>
+<p>Careers</p>
+</div>
+
+<div>
+<h4>Support</h4>
+<p>Help Center</p>
+<p>Contact</p>
+</div>
+
+<div>
+<h4>Social</h4>
+<p>Instagram</p>
+<p>Twitter</p>
+</div>
+
+</footer>
+
+</body>
+</html>

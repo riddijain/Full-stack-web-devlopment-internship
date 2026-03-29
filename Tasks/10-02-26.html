@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Card with Buttons</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background: #f4f6ff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        /* Card */
+        .card {
+            background: white;
+            padding: 25px;
+            width: 300px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        .card h2 {
+            margin-bottom: 10px;
+        }
+
+        /* Buttons */
+        .buttons {
+            margin-top: 15px;
+        }
+
+        button {
+            margin: 5px;
+            padding: 10px 15px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            color: white;
+        }
+
+        .like {
+            background: #4caf50;
+        }
+
+        .share {
+            background: #2196f3;
+        }
+
+        .delete {
+            background: #f44336;
+        }
+
+        button:hover {
+            opacity: 0.8;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="card">
+        <h2>My Card 💖</h2>
+        <p>This is a simple card with buttons.</p>
+
+        <div class="buttons">
+            <button class="like">Like 👍</button>
+            <button class="share">Share 🔗</button>
+            <button class="delete">Delete ❌</button>
+        </div>
+    </div>
+
+</body>
+</html>
